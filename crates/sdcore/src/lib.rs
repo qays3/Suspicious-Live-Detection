@@ -1,0 +1,23 @@
+pub mod analyze;
+pub mod baseline;
+pub mod casepath;
+pub mod collect;
+pub mod exports;
+pub mod disk;
+pub mod fsread;
+pub mod host;
+pub mod hashutil;
+pub mod nix;
+pub mod win;
+pub mod live;
+pub mod model;
+pub mod report;
+pub mod store;
+pub mod timeconv;
+pub mod ai;
+pub mod vm;
+pub mod window;
+pub mod workstation;
+
+pub const TOOL_NAME: &str = "sdetect";
+pub const TOOL_VERSION: &str = env!("CARGO_PKG_VERSION");

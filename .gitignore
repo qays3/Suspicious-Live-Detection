@@ -1,0 +1,9 @@
+target/
+bin/
+profiles/
+case/
+*.db
+*.db-wal
+*.db-shm
+sdetect-crash.log
+build-win.log
